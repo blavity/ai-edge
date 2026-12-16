@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ai-edge
+  description: "AI Edge Workshops"
+  annotations:
+    github.com/project-slug: blavity/ai-edge
+spec:
+  type: library
+  lifecycle: production
+  owner: engineering
